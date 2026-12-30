@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ</title>
+    <!-- Online -->
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> -->
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+   <style>
+    
+    .fit-img
+    {
+        height: 300px;
+        object-fit: cover;
+    }
+    .section-title {
+      color: #d9232e;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .product-card {
+      border: 1px solid #e6e6e6;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .product-img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #1f2937;
+      margin-bottom: 0.5rem;
+    }
+
+.carousel-track 
+{
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.carousel-slide 
+{
+  flex: 0 0 100%; /* Hoặc 300px nếu hiển thị nhiều ảnh */
+  max-width: 100%;
+  scroll-snap-align: start;
+}
+
+.carousel-slide img 
+{
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9; /* Hoặc cố định height: 320px */
+  max-height: 450px;  /* Chặn không cho ảnh quá cao trên màn hình lớn */
+  object-fit: cover;    /* Lấp đầy khung và giữ đúng tỷ lệ, không méo */
+  object-position: center;
+  border-radius: 12px;
+}
+
+</style>
+</head>
+<body> 
+<!-- nav -->
+ <div class="container"> 
+
+
+ <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top border-bottom shadow-sm py-2"> 
+  <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-primary fs-4" href="TrangChu.html"> <i class="bi bi-house">Trang Chủ</i></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+      </button> 
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Cửa Hàng</a>
+              </li>
+              <li class="nav-item">
+                  <a class="nav-link" href="#">Tin Tức & Ưu Đãi</a>
+              </li>
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Sản Phẩm
+                  </a>
+                  <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="sanpham1.html">Trà & Thức Uống Nhật Bản </a></li>
+                      <li><a class="dropdown-item" href="#">Đồ Lưu Niệm & Văn Hóa Nhật</a></li>
+                      <li><a class="dropdown-item" href="#">Thời Trang & Phụ Kiện Truyền Thống </a></li>
+                      <li><a class="dropdown-item" href="#">Mì & Ẩm Thực Khô Nhật Bản</a></li>
+                      <li><a class="dropdown-item" href="#">Đồ Chơi & Mô Hình</a></li>
+                      <li><a class="dropdown-item" href="#">Truyện tranh & Văn hóa đọc Nhật Bản</a></li>
+                      <li><a class="dropdown-item" href="banhngot.html">Bánh Ngọt </a></li>
+                  </ul>
+              </li>
+          </ul>
+          <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            
+          </form>
+           <!-- Menu tài khoản người dùng (Avatar Dropdown) -->
+        <div class="dropdown text-end right ">
+          <a class="d-block link-body-emphasis text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <img src="img/hehe.jpg" alt="mdo" width="32" height="32" class="rounded-circle border border-white">
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end text-small">
+              <li><a class="dropdown-item" href="#">New project...</a></li>
+              <li><a class="dropdown-item" href="#">Settings</a></li>
+              <li><a class="dropdown-item" href="#">Profile</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Sign out</a></li>
+
+              
+          </ul>
+      </div>
+      </div>
+  </div>
+</nav>
+<!-- nav -->
+
+
+ 
+  <!-- Carousel  -->
+  <div class="row mt-3">
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2000">
+         <div class="carousel-slide"><img src="img3/bb3.jpg" class="d-block w-100" alt="...">
+         </div></div> 
+        <div class="carousel-item" data-bs-interval="2000">
+          <div class="carousel-slide"><img src="img3/kc3.jpg" class="d-block w-100" alt="..."></div>
+        </div>
+        <div class="carousel-item" data-bs-interval="2000"> 
+          <div class="carousel-slide"><img src="img3/kc4.jpg" class="d-block w-100" alt="..."></div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden"></span>
+      </button>
+   </div>
+   </div>
+<!-- Carousel -->
+
+          <!-- Cards -->
+          <h1 class="text-center my-4" style="color: red;">CHUYẾN ĐI DU LỊCH-TRẢI NGHIỆM NHẬT BẢN</h1>
+          <!-- GiamGia -->
+          <div class="text-center my-3">
+            <button
+              class="btn btn-warning fw-bold"
+              data-bs-toggle="modal"
+              data-bs-target="#saleModal"
+            >
+              Nhận mã giảm giá
+            </button>
+          </div>
+  
+          <div class="modal fade" id="saleModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content text-center">
+                <div
+                  class="modal-header bg-white text-warning justify-content-center position-relative"
+                >
+                  <h5 class="modal-title fw-bold">🔥 Japanese 🔥</h5>
+                  <button
+                    type="button"
+                    class="btn-close btn-close-white position-absolute end-0 me-3"
+                    data-bs-dismiss="modal"
+                  ></button>
+                </div>
+                <div class="modal-body">
+                  <p class="mb-1">
+                    Giảm ngay <strong>5%</strong> cho chuyến đi đầu tiên
+                  </p>
+                  <p class="mb-0">
+                    Nhập mã: <strong class="text-danger">ĐiNhatBanCungJapanese</strong> khi đặt
+                    lịch đi.
+                  </p>
+                </div>
+                <div
+                  class="modal-footer bg-white text-white py-2 justify-content-center"
+                >
+                  <small>Áp dụng đến hết hôm nay!</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- GiamGia -->
+          <div class="row mt-3">
+            <div class="col-md-3 mb-4">
+              <div class="card h-100">
+                <img src="img3/Nagoya Castle.jpg" alt="Japanese Matcha" class="w-100 fit-img">
+                <div class="card-body d-flex flex-column">
+                  <p>Nhật Bản: Nagoya- Kyoto- Làng cổ Shirakawago- Takayama- Núi Phú Sĩ- Tokyo- Vịnh Odaiba Với Sự Vui Vẻ Trải Nghiệm (4 đêm khách sạn)Trải nghiệm tắm Onsen và thưởng thức thịt bò Hida</p>
+                  <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                  <!-- The Modal -->
+                  <div class="modal" id="myModal">
+                    <div class="modal-dialog">
+                      <div class="modal-content">   
+                        
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                          <h4 class="modal-title">Đơn Hàng </h4>
+                          <button type="button" class="btn" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                          <div class="mb-3">
+                            <label class="form-label"> Nhập Số Lượng</label>
+                            <input type="number" class="form-control form-control-sm" style="width: 80px;" >
+                          </div>
+                          <div class="mb-3">
+                            <label class="form-label">Ghi chú</label>
+                            <textarea class="form-control" rows="2" placeholder="Nhập ghi chú đơn hàng..."></textarea>
+            
+                           <!-- Modal footer -->
+                           <div class="modal-footer">
+                           <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Thêm Vào Giỏ Hàng</button>
+                           </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    </div> 
+               </div>
+               </div>
+               </div>
+              
+        
+                <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img3/phusi.jpg" alt="Ceremonial Matcha" class="w-100 fit-img">
+                      <div class="card-body d-flex flex-column">
+                        <p>Nhật Bản: Tokyo – Núi Phú Sĩ – Kyoto – Osaka (4 đêm khách sạn, Trải nghiệm shinkansen & trà đạo, thưởng thức bò Wagyu nhúng lẩu, xem biểu diễn Geisha và mặc Yukata dạo phố)</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Cards -->
+
+                <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img3/truottuyet.jpg" alt="Ceremonial Matcha" class="w-100 fit-img">
+                      <div class="card-body d-flex flex-column">
+                        <p>Nhật Bản: Trượt tuyết mùa đông – Xe đón tiễn + Lưu trú khu nghỉ dưỡng cao cấp Club Med Tomamu Hokkaido 5 sao</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                    <!-- Cards -->
+                    <div class="col-md-3 mb-4">
+                      <div class="card h-100">
+                        <img src="img3/osaka.jpg" alt="Hình ảnh" class="w-100 fit-img">
+                        <div class="card-body d-flex flex-column">
+                          <p>Nhật Bản: Osaka – Kobe – Kyoto – Arashiyama – Nagoya – Núi Phú Sĩ – Tokyo – Vịnh Odaiba (Thưởng thức bò Kobe & Trải nghiệm trà đạo, shinkansen & xe kéo tại Rừng tre Arashiyama)</p>
+                          <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                        </div>
+                      </div>
+                    </div>
+                  <!-- Cards -->
+
+                  
+                <!-- img -->
+                <div class="container my-4">
+                    <div class="col-12">
+                      <img src="img3/kc5.jpg" class="img- w-100 mb-" alt="...">
+                    </div>
+                  </div>
+                  
+                  <div class="row mt-4">
+                  
+                  </div>
+                
+                <!-- img -->
+
+                <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img3/hokkaido.jpg" alt="Hình ảnh" class="w-100 fit-img ">
+                      <div class="card-body d-flex flex-column">
+                        <p> Nhật Bản: Trượt tuyết mùa đông – Combo 4N3Đ Xe đón tiễn + Lưu trú khu nghỉ dưỡng cao cấp Club Med Sahoro Hokkaido</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img3/Autumn in Shirakawago, Japan.jpg" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body d-flex flex-column">
+                        <p>Nhật Bản: Tokyo – Núi Phú Sĩ – Oshino Hakkai – Làng cổ Shirakawa – Kyoto – Osaka (Thưởng thức bò Kobe)</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img3/ky.webp" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body d-flex flex-column">
+                        <p> Nhật Bản: Osaka – Kyoto – Nagoya – Núi Phú Sĩ – Tokyo</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img3/thuyen.webp" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body">
+                        <p> Trải nghiệm du lịch nghỉ dưỡng sang trọng cùng du thuyền Spectrum of the Seas: Trung Quốc – Nhật Bản (Thượng Hải – Nagasaki – Kagoshima)</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Lịch Đi</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+
+                <!-- 3. FORM GỬI ĐÁNH GIÁ MỚI TRỰC TIẾP TRÊN TRANG -->
+                <div class="">
+                    <div class="col-12">
+                      <div class="card shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <h1>Hãy Đánh Giá Chúng Tôi</h1>
+                          <h5 class="card-title mb-3">Gửi đánh giá của bạn</h5>
+                         
+                            <!-- Họ tên & Email -->
+                            <div class="row g-3 mb-3">
+                              <div class="col-md-6">
+                                <label for="reviewerName" class="form-label">Họ và tên <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="reviewerName" placeholder="Nhập tên của bạn" required>
+                              </div>
+                              <div class="col-md-6">
+                                <label for="reviewerEmail" class="form-label">Email (không bắt buộc)</label>
+                                <input type="email" class="form-control" id="reviewerEmail" placeholder="example@gmail.com">
+                              </div>
+                            </div>
+                  
+                            <!-- Nội dung đánh giá -->
+                            <div class="mb-3">
+                              <label for="reviewContent" class="form-label">Nội dung đánh giá <span class="text-danger">*</span></label>
+                              <textarea class="form-control" id="reviewContent" rows="3" placeholder="Chia sẻ cảm nhận của bạn..." required></textarea>
+                            </div>
+                  
+                            <button type="submit" class="btn btn-primary px-4">Gửi đánh giá</button>
+                          
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                        
+                <!-- FORM GỬI ĐÁNH GIÁ MỚI TRỰC TIẾP TRÊN TRANG  -->
+                 
+                <!-- Map -->
+                   <div class="row mt-4"> 
+                   <div class="col-12">
+                     <h5>Company</h5>
+                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d207447.05401888338!2d139.5760610946033!3d35.668131368854965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b857628235d%3A0xcdd8aef709a2b520!2sTokyo%2C%20Japan!5e0!3m2!1sen!2sus!4v1796199656837!5m2!1sen!2sus" width="1300" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                   </div>
+                 </div>
+                 <!-- Map -->
+                  
+                  <!-- Footers -->
+                  <footer class="py-3 my-4"> 
+                  <ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
+                  <li class="nav-item">
+                  <a href="#" class="nav-link px-2 text-body-secondary">Trang Chủ</a>
+                  </li> <li class="nav-item"><a href="index.html" class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li> </ul> <p class="text-center text-body-secondary">© 2026 JapanH-Duck, Inc</p> </footer>
+                  <!-- Footers -->
+
+                  
+</body>
+</html>

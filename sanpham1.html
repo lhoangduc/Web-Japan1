@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trà & Thức Uống Nhật Bản</title>
+    <!-- Online -->
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> -->
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+   <style>
+    
+    .fit-img
+    {
+        height: 300px;
+        object-fit: cover;
+    }
+    .section-title {
+      color: #d9232e;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .product-card {
+      border: 1px solid #e6e6e6;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .product-img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #1f2937;
+      margin-bottom: 0.5rem;
+    }
+
+    .carousel-track 
+{
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.carousel-slide 
+{
+  flex: 0 0 100%; /* Hoặc 300px nếu hiển thị nhiều ảnh */
+  max-width: 100%;
+  scroll-snap-align: start;
+}
+
+.carousel-slide img 
+{
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9; /* Hoặc cố định height: 320px */
+  max-height: 450px;  /* Chặn không cho ảnh quá cao trên màn hình lớn */
+  object-fit: cover;    /* Lấp đầy khung và giữ đúng tỷ lệ, không méo */
+  object-position: center;
+  border-radius: 12px;
+}
+   
+
+
+
+
+</style>
+</head>
+<body> 
+  <!-- nav -->
+<div class="container"> 
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top border-bottom shadow-sm py-2"> 
+      <div class="container-fluid">
+          <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-primary fs-4" href="index.html  "> <i class="bi bi-house">Trang Chủ</i></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+          </button> 
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                      <a class="nav-link active" aria-current="page" href="#">Cửa Hàng</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="#">Tin Tức & Ưu Đãi</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          Sản Phẩm
+                      </a>
+                      <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Trà & Thức Uống Nhật Bản </a></li>
+                          <li><a class="dropdown-item" href="#">Đồ Lưu Niệm & Văn Hóa Nhật</a></li>
+                          <li><a class="dropdown-item" href="#">Thời Trang & Phụ Kiện Truyền Thống </a></li>
+                          <li><a class="dropdown-item" href="#">Mì & Ẩm Thực Khô Nhật Bản</a></li>
+                          <li><a class="dropdown-item" href="#">Đồ Chơi & Mô Hình</a></li>
+                          <li><a class="dropdown-item" href="#">Truyện tranh & Văn hóa đọc Nhật Bản</a></li>
+                      </ul>
+                  </li>
+              </ul>
+              <form class="d-flex" role="search">
+                  <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                
+              </form>
+               <!-- Menu tài khoản người dùng (Avatar Dropdown) -->
+            <div class="dropdown text-end right ">
+              <a class="d-block link-body-emphasis text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <img src="img/hehe.jpg" alt="mdo" width="32" height="32" class="rounded-circle border border-white">
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end text-small">
+                  <li><a class="dropdown-item" href="#">New project...</a></li>
+                  <li><a class="dropdown-item" href="#">Settings</a></li>
+                  <li><a class="dropdown-item" href="#">Profile</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Sign out</a></li>
+
+                  
+              </ul>
+          </div>
+          </div>
+      </div>
+  </nav>
+  <!-- nav -->
+
+  <!-- Carousel  -->
+  <div class="row mt-3">
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2000">
+         <div class="carousel-slide"><img src="img2/trane1.jpg" class="d-block w-100" alt="...">
+         </div></div> 
+        <div class="carousel-item" data-bs-interval="2000">
+          <div class="carousel-slide"><img src="img2/trane2.jpg" class="d-block w-100" alt="..."></div>
+        </div>
+        <div class="carousel-item" data-bs-interval="2000"> 
+          <div class="carousel-slide"><img src="img2/trane3.jpg" class="d-block w-100" alt="..."></div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden"></span>
+      </button>
+   </div>
+   </div>
+<!-- Carousel -->
+
+          <!-- Cards -->
+          <h1 class="text-center my-4" style="color: red;">MATCHA-GREEN TEA</h1>
+          <div class="row mt-3">
+            <div class="col-md-3 mb-4">
+              <div class="card h-100">
+                <img src="img2/matcha2.webp" alt="Japanese Matcha" class="w-100 fit-img">
+                <div class="card-body d-flex flex-column">
+                  <h4>JAPANESE MATCHA</h4>
+                  <p>Tự Nhiên - Không phụ gia, chỉ là bột Matcha nghiền nát từ lá trà nguyên chất! Đã được kiểm tra trong phòng thí nghiệm về độ tinh khiết.</p>
+                  <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                  <!-- The Modal -->
+                  <div class="modal" id="myModal">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                          <h4 class="modal-title">Đơn Hàng </h4>
+                          <button type="button" class="btn" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                          <div class="mb-3">
+                            <label class="form-label"> Nhập Số Lượng</label>
+                            <input type="number" class="form-control form-control-sm" style="width: 80px;" >
+                          </div>
+                          <div class="mb-3">
+                            <label class="form-label">Ghi chú</label>
+                            <textarea class="form-control" rows="2" placeholder="Nhập ghi chú đơn hàng..."></textarea>
+            
+                           <!-- Modal footer -->
+                           <div class="modal-footer">
+                           <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Thêm Vào Giỏ Hàng</button>
+                           </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    </div> 
+               </div>
+               </div>
+               </div>
+              
+        
+                <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/japanese matcha.webp" alt="Ceremonial Matcha" class="w-100 fit-img">
+                      <div class="card-body d-flex flex-column">
+                        <h4>Premium Ceremonial Master’s Blend Matcha</h4>
+                        <p>Tự Nhiên - Không phụ gia, chỉ là bột Matcha nghiền nát từ lá trà nguyên chất! Đã được kiểm tra trong phòng thí nghiệm về độ tinh khiết.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Cards -->
+
+                <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/nghile.webp" alt="Ceremonial Matcha" class="w-100 fit-img">
+                      <div class="card-body d-flex flex-column">
+                        <h4>CEREMONIAL MATCHA</h4>
+                        <p>Bột trà xanh matcha chất lượng cao, màu xanh đẹp, vị thanh dịu và dễ đánh bọt cho thức uống đậm vị trà Nhật.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                    <!-- Cards -->
+                    <div class="col-md-3 mb-4">
+                      <div class="card h-100">
+                        <img src="img2/kira.webp" alt="Hình ảnh" class="w-100 fit-img">
+                        <div class="card-body d-flex flex-column">
+                          <h4>KIRAMEKI</h4>
+                          <p>Bột trà xanh matcha chất lượng cao, màu xanh đẹp, vị thanh dịu và dễ đánh bọt cho thức uống đậm vị trà Nhật.</p>
+                          <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                        </div>
+                      </div>
+                    </div>
+                  <!-- Cards -->
+
+                  
+
+                  <!-- Cards -->
+                <h1 class="text-center my-4" style="color: red;">Trà</h1>
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/tra.jpg" alt="Hình ảnh" class="w-100 fit-img ">
+                      <div class="card-body d-flex flex-column">
+                        <h4>Gyokuro</h4>
+                        <p> Bánh Mochi có lớp bột mịn và được rắc bột đậu nành trên trên mặt</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/tra2.webp" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body d-flex flex-column">
+                        <h4>Kabusecha</h4>
+                        <p>Bánh Mochi tráng qua bột đậu nành rang và có hương vị đậu thơm ngon.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/tra3.jpg" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body">
+                        <h4>Sencha</h4>
+                        <p> Bánh Mochi với nhân kem mát lạnh bên trong.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/tra4.jpg" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body">
+                        <h4>Shincha</h4>
+                        <p> Bánh Mochi được nhúng vào sữa đậu đỏ đặc biệt có hương vị ngọt ngào.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                  <h1 class="text-center my-4" style="color: red;">Nước ngọt có ga & Giải khát</h1>
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/soda1.webp" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body">
+                        <h4>Ramune</h4>
+                        <p> Bánh Mochi dài và mỏng thường có hương vị truyền thống.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/soda2.jpg" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body">
+                        <h4>Melon Soda</h4>
+                        <p> Bánh Mochi thường được sử dụng trong các lễ kỷ niệm.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/sua1.jpg" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body">
+                        <h4>Calpis / Calpico</h4>
+                        <p>hòa quyện với lớp cacao nguyên chất phủ trên mặt bánh.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cards -->
+
+                  <!-- Cards -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                      <img src="img2/sua2.jpg" alt="Hình ảnh" class="w-100 fit-img">
+                      <div class="card-body">
+                        <h4>Yakult</h4>
+                        <p>hai lớp vỏ bánh được làm từ bột và được quết một lớp mật ong.</p>
+                        <a href="#" class="btn btn-primary mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#myModal">Đặt Mua</a>
+                      </div>
+                    </div>
+                  </div>    
+                  <!-- Cards -->
+                   
+                  
+                  <!-- Footers -->
+                  <footer class="py-3 my-4"> 
+                  <ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
+                  <li class="nav-item">
+                  <a href="#" class="nav-link px-2 text-body-secondary">Trang Chủ</a>
+                  </li> <li class="nav-item"><a href="index.html" class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li> </ul> <p class="text-center text-body-secondary">© 2026 JapanH-Duck, Inc</p> </footer>
+                  <!-- Footers -->
+
+                  
+</body>
+</html>
